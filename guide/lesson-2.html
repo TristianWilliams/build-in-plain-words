@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2: Your first build: a recipe card page | Build in Plain Words</title>
+<meta name="description" content="Lesson 2 of the free starter guide: describe a recipe card page to an AI helper, save it and open it.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="lesson">
+<a class="skip" href="#main">Skip to the main content</a>
+
+<header class="site">
+  <div class="wrap wide site-inner">
+    <p class="name"><a href="../index.html">Build in Plain Words</a></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="index.html">Free guide</a></li>
+        <li><a href="../course.html">The course</a></li>
+        <li><a href="../index.html#questions">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <p class="kicker">Free Starter Guide, Lesson 2 of 3</p>
+      <h1>Your first build: a recipe card page</h1>
+      <p class="lead">Describe a recipe page in plain words, save it, open it and print it for the kitchen.</p>
+      <div class="actions">
+        <button class="button secondary" type="button" onclick="window.print()">Print this lesson</button>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="body-title">
+    <div class="wrap">
+      <h2 id="body-title">In this lesson</h2>
+      <p>In this lesson you will:</p>
+      <ul>
+        <li>describe a recipe card to your AI helper,</li>
+        <li>save what it writes as a file on your computer,</li>
+        <li>open your recipe card and print it.</li>
+      </ul>
+      <p>Time: about 45 minutes.</p>
+
+      <h2>A few words first</h2>
+      <ul>
+        <li>A <strong>web page</strong> is a page you look at in a web browser. Your recipe card will be a web page that lives only on your own computer. Nobody else can see it unless you send it to them.</li>
+        <li><strong>Code</strong> is a set of instructions written for the computer. The AI writes the code. You do not need to read or understand it. You only copy it and save it.</li>
+        <li><strong>HTML</strong> is the kind of code that web pages are written in.</li>
+        <li>A <strong>file</strong> is one saved thing on your computer, like a letter or a photo.</li>
+        <li>A <strong>folder</strong> is a place on your computer that holds files, like a drawer.</li>
+        <li>A <strong>file name</strong> is what a file is called. The part after the dot is called the <strong>extension</strong>. It tells the computer what kind of file it is. A file name ending in <strong>.html</strong> tells the computer "this is a web page".</li>
+        <li>A <strong>text editor</strong> is a simple program for typing plain words, with no bold, colors or pictures. Windows comes with one called <strong>Notepad</strong>. Macs come with one called <strong>TextEdit</strong>.</li>
+        <li><strong>Plain text</strong> means only letters and numbers, with no formatting. Code must be saved as plain text, or it will not work.</li>
+      </ul>
+
+      <h2>Before you start</h2>
+      <p>Have your recipe ready. You can type it from a card or a cookbook. If you do not have one to hand, use this one:</p>
+      <blockquote class="say">
+        <p class="label">Type this</p>
+        <p>Scrambled eggs for two<br>
+        Ingredients: 4 eggs, 2 tablespoons milk, 1 tablespoon butter, a pinch of salt, a pinch of pepper.<br>
+        Steps:<br>
+        1. Crack the eggs into a bowl. Add the milk, salt and pepper. Beat with a fork.<br>
+        2. Melt the butter in a pan over low heat.<br>
+        3. Pour in the eggs. Stir gently with a spatula until just set.<br>
+        4. Serve right away.</p>
+      </blockquote>
+
+      <h2>Part 1: Ask the AI to make the page</h2>
+      <ol class="steps">
+        <li>
+          <h3>Open your AI helper.</h3>
+          <p>Open your web browser, type <code>chatgpt.com</code> in the address bar, and press <strong>Enter</strong> or <strong>Return</strong>. Sign in if it asks.</p>
+        </li>
+        <li>
+          <h3>Start a new chat.</h3>
+          <p>Click <strong>New chat</strong>. This gives you a clean page, so the AI is not mixed up by your earlier questions.</p>
+        </li>
+        <li>
+          <h3>Describe what you want.</h3>
+          <p>Click in the typing box. Type or copy this exactly:</p>
+          <blockquote class="say">
+            <p class="label">Type this</p>
+            <p>Please make me a simple web page for a recipe card.<br>
+            Put everything in one single HTML file. Do not use any other files, pictures or links to other websites.<br>
+            Use big, easy-to-read text.<br>
+            Put the recipe name at the top, then the ingredients as a list, then the steps as a numbered list.<br>
+            Make it look clean when I print it on one sheet of paper.<br>
+            Show me the whole file in one box, so I can copy it all at once.<br>
+            Here is my recipe:</p>
+          </blockquote>
+        </li>
+        <li>
+          <h3>Add your recipe.</h3>
+          <p>Do not press Enter yet. Hold down the <strong>Shift</strong> key and press <strong>Enter</strong> to start a new line. Then type or paste your recipe under the words you just typed.</p>
+          <p>Now press <strong>Enter</strong> (Windows) or <strong>Return</strong> (Mac) to send it.</p>
+        </li>
+        <li>
+          <h3>Wait for the answer.</h3>
+          <p>The AI writes a short message, then a box full of code. The code box usually has a darker background. It may take 10 to 30 seconds to finish. Wait until the text stops moving.</p>
+        </li>
+        <li>
+          <h3>Copy the code.</h3>
+          <p>Look at the top or bottom corner of the code box for a button that says <strong>Copy</strong> or <strong>Copy code</strong>. Click it. The whole code is now copied, ready to paste.</p>
+          <ul>
+            <li>If you are using Claude or Gemini and you see a picture of your page instead of code, look for a tab or button marked <strong>Code</strong>, then find the <strong>Copy</strong> button.</li>
+            <li>If there is no Copy button, ask: <code>Please show the whole file again in one code box.</code></li>
+            <li>Only copy what is inside the code box, not the AI's chatty message around it.</li>
+          </ul>
+        </li>
+      </ol>
+      <p>Leave the browser open. You now save the code as a file. Follow the steps for your computer: <a href="#windows">Windows</a> or <a href="#mac">Mac</a>.</p>
+
+      <h2 id="windows">Part 2 (Windows): Save it with Notepad</h2>
+      <ol class="steps" start="7" style="counter-reset: step 6">
+        <li>
+          <h3>Make a folder for your pages.</h3>
+          <p>Click the <strong>File Explorer</strong> icon. It looks like a yellow folder, on the bar at the bottom of the screen. On the left, click <strong>Documents</strong>. At the top, click <strong>New</strong>, then <strong>Folder</strong>. Type the name <code>My Web Pages</code> and press <strong>Enter</strong>.</p>
+        </li>
+        <li>
+          <h3>Open Notepad.</h3>
+          <p>Click the <strong>Start</strong> button (the Windows logo at the bottom of the screen). Type <code>Notepad</code>. Click <strong>Notepad</strong> when it appears.</p>
+        </li>
+        <li>
+          <h3>Paste the code.</h3>
+          <p>Click inside the big white area of Notepad. Press <strong>Ctrl</strong> and <strong>V</strong> together. The code appears. It is fine if it looks like a jumble.</p>
+        </li>
+        <li>
+          <h3>Choose Save as.</h3>
+          <p>Click <strong>File</strong> at the top left, then <strong>Save as</strong>.</p>
+        </li>
+        <li>
+          <h3>Pick the folder.</h3>
+          <p>In the window that opens, click <strong>Documents</strong> on the left, then double-click your <strong>My Web Pages</strong> folder.</p>
+        </li>
+        <li>
+          <h3>Set the file type.</h3>
+          <p>Near the bottom, find <strong>Save as type</strong>. Click it and choose <strong>All files</strong>.</p>
+          <p>This step matters. If you skip it, Windows adds ".txt" to the end and the page will not open in your browser.</p>
+        </li>
+        <li>
+          <h3>Type the file name.</h3>
+          <p>Click in the <strong>File name</strong> box. Delete anything already there. Type:</p>
+          <p><strong>recipe.html</strong></p>
+          <p>If you see an <strong>Encoding</strong> box, make sure it says <strong>UTF-8</strong>.</p>
+        </li>
+        <li>
+          <h3>Save.</h3>
+          <p>Click <strong>Save</strong>. You can close Notepad now.</p>
+        </li>
+        <li>
+          <h3>Open your recipe card.</h3>
+          <p>Go back to File Explorer, open <strong>Documents</strong>, then <strong>My Web Pages</strong>. Double-click <strong>recipe.html</strong>. Your recipe card opens in your web browser.</p>
+        </li>
+      </ol>
+      <p>Go on to <a href="#print">Part 3</a>.</p>
+
+      <h2 id="mac">Part 2 (Mac): Save it with TextEdit</h2>
+      <ol class="steps" start="7" style="counter-reset: step 6">
+        <li>
+          <h3>Make a folder for your pages.</h3>
+          <p>Click the <strong>Finder</strong> icon (the blue and white face) at the bottom of the screen. On the left, click <strong>Documents</strong>. At the top of the screen, click <strong>File</strong>, then <strong>New Folder</strong>. Type the name <code>My Web Pages</code> and press <strong>Return</strong>.</p>
+        </li>
+        <li>
+          <h3>Open TextEdit.</h3>
+          <p>Press <strong>Command</strong> and the <strong>space bar</strong> together. A search box appears. Type <code>TextEdit</code> and press <strong>Return</strong>.</p>
+          <p>If a window asks you to pick a file, click <strong>New Document</strong> at the bottom left.</p>
+        </li>
+        <li>
+          <h3>Switch to plain text.</h3>
+          <p>This step matters. At the top of the screen, click <strong>Format</strong>, then <strong>Make Plain Text</strong>. If it asks you to confirm, click <strong>OK</strong>.</p>
+          <p>If the menu says <strong>Make Rich Text</strong> instead, the document is already plain text. Leave it.</p>
+        </li>
+        <li>
+          <h3>Paste the code.</h3>
+          <p>Click inside the white area. Press <strong>Command</strong> and <strong>V</strong> together. The code appears. It is fine if it looks like a jumble.</p>
+        </li>
+        <li>
+          <h3>Save.</h3>
+          <p>At the top of the screen, click <strong>File</strong>, then <strong>Save</strong>.</p>
+        </li>
+        <li>
+          <h3>Type the file name.</h3>
+          <p>In the <strong>Save As</strong> box, delete what is there and type:</p>
+          <p><strong>recipe.html</strong></p>
+        </li>
+        <li>
+          <h3>Pick the folder.</h3>
+          <p>Next to <strong>Where</strong>, choose <strong>Documents</strong>, then your <strong>My Web Pages</strong> folder. If you only see a short list, click the small arrow next to the file name to see more folders.</p>
+        </li>
+        <li>
+          <h3>Click Save, then Use .html.</h3>
+          <p>Click <strong>Save</strong>. If a message asks which ending to use, click <strong>Use .html</strong>. You can close TextEdit now.</p>
+        </li>
+        <li>
+          <h3>Open your recipe card.</h3>
+          <p>In Finder, open <strong>Documents</strong>, then <strong>My Web Pages</strong>. Double-click <strong>recipe.html</strong>. Your recipe card opens in your web browser, usually Safari.</p>
+        </li>
+      </ol>
+
+      <h2 id="print">Part 3: Print it</h2>
+      <ol class="steps" start="16" style="counter-reset: step 15">
+        <li>
+          <h3>Look at your recipe card.</h3>
+          <p>Check the name, the ingredients and the steps. If anything is wrong or you want a change, <a href="lesson-3.html">Lesson 3</a> shows you how to ask for it.</p>
+        </li>
+        <li>
+          <h3>Print it.</h3>
+          <p>Press <strong>Ctrl</strong> and <strong>P</strong> (Windows) or <strong>Command</strong> and <strong>P</strong> (Mac). A print window opens with a small picture of the page. This picture is called the <strong>print preview</strong>. If it looks right, click <strong>Print</strong>.</p>
+        </li>
+      </ol>
+
+      <h2>If something went wrong</h2>
+      <ul>
+        <li><strong>The file opened in Notepad or TextEdit, not the browser.</strong> The file was saved as plain words, not as a web page. On Windows, do steps 10 to 14 again and make sure <strong>Save as type</strong> says <strong>All files</strong>. On a Mac, do steps 9 to 14 again and make sure you chose <strong>Make Plain Text</strong> before pasting.</li>
+        <li><strong>The page shows lots of code words instead of a recipe card.</strong> The code was saved in the wrong format. Start Part 2 again from the top, with a new empty Notepad or TextEdit document.</li>
+        <li><strong>The page is blank, or only half there.</strong> Part of the code was missed when copying. Go back to the AI chat, click <strong>Copy</strong> again, and save again over the same file.</li>
+        <li><strong>You can't find the file.</strong> Open your <strong>Documents</strong> folder and look in <strong>My Web Pages</strong>. If it is not there, open <strong>Downloads</strong> or the <strong>Desktop</strong>.</li>
+      </ul>
+
+      <h2>When you finish</h2>
+      <p>You have made a web page by describing it, saved it on your own computer, and printed it. Well done. That is a real build.</p>
+      <nav class="pager" aria-label="Lesson">
+        <a class="button secondary" href="index.html">Back to guide</a>
+        <a class="button" href="lesson-3.html">Next lesson: Fix it by asking</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="index.html">Free guide</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../terms.html">Terms</a></li>
+      <li><a href="../refunds.html">Refunds</a></li>
+    </ul>
+    <p>Build in Plain Words. <span class="placeholder">[PLACEHOLDER: business name and address]</span></p>
+  </div>
+</footer>
+</body>
+</html>
